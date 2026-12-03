@@ -1,0 +1,105 @@
+*INTRODUCTION TO JS*
+--> JAVASCRIPT is a high level programming language used to create dynamic applications -> runs in the 
+browser
+
+HTML -> skeleton structure of a web page
+CSS -> styling
+JS -> user interactivity
+
+*JS has 2 core functions*
+1. User interactivity 
+---> Allowing  users to interact with web applications
+--> e.g. scroll,hover , copy, paste,cut,zoom ,typing, clicking, submitting forms
+2. Reactivity 
+---> Automatic loading of data without requiring a manual refresh 
+
+*where do we write JS?*
+1. Internal JS 
+   Could be in the head section or body section (right above the closing body tag)
+2. External JS
+   -> a separate JS and HTML file linked through a script with an src attribute 
+
+
+*Variables* 
+-> A named container used to hold / store values
+
+*Variable naming rules* 
+1. A variable can only contain letters ,numbers ,underscores and dollar signs
+2. A variable can only start with letters, underscores or $
+3. Variable names cannot be reserved key words
+4. Uppercase and lowercase mean different variables
+
+*How to declare a variable in JS*
+1. Using let keyword
+  -> Used when a value assigned to a variable can be reassigned
+2. Using const keyword
+  -> used to declare variables whose values are constants
+3. Using var keyword
+  -> works just like let but is outdated : used in older versions of browsers 
+  -> was replaced by let -> it is depracated
+
+
+*Data Types in JS*
+-> We have 3 primitive data types in JS:
+1. string
+  -> A sequence of alphanumeric char(s) enclosed in single / double quotes 
+    "James" , 'John'
+2. number
+  -> represents both whole numbers(int) and floating point numbers(float)
+3. Boolean
+  -> represents Truth values : true and false 
+
+
+*How to output in JS*
+   -> use *console.log()* -> equivalent of print() in Python
+   -> outputs in the console window of your browser
+*How to check for data types in JS*
+   -> use typeof() -> equivalent of type() in Python
+
+
+*String Operations*
+1. Accessing char(s) in a string -> use indexing (IN JS we dont have -ve based indexing)
+2. Determining length / no of char(s) in a string   - length
+3. Concatenation of strings  -> joining two or more strings together 
+    -> use "+" or use concat() method
+4. slice -> extracting a portion of a string -> uses indexing
+    slice(start,end) -> ending point isnt included
+5.Template Literals -> a way to embed variables in strings -> equivalent of f-string in Python -> uses backticks
+6. Uppercase and Lowercase -> toUpperCase() & toLowerCase()
+7. Split -> splits string chars using a specified separator into substrings and places the substrings in an array 
+8. trim() -> used to remove whitespaces from a string -> equivalent of strip() in Python
+     -> trimStart() or trimLeft()
+     -> trimEnd() or trimRight()
+
+
+
+*JS Operators*
+1. Arithmetic Operators -> used for numeric operations
+     +, -, / , * , 
+     ** -> exponent / power --> 2 ** 4 -> 2 ^4 = 16
+      %
+     ++ : increment operator :increase by 1
+      -- : decrement operator :decrease by 1
+
+2. Logical Operators  -> used for logical operations -> popular with conditional statements
+   -> logical and ( && ) : only true if all are true
+   -> logical or ( || ) : true if at least one is true
+   -> logical not ( ! ) : negates a boolean value
+
+3. Assignment Operators -> used to assign values to a variable 
+    = : default assignment operator 
+    += : add then assign 
+    -= , /=, **=, %=
+
+4. Comparison Operators -> used to compare two or more values 
+    == : loose equality
+    === : strict equality
+
+true -> false
+
+
+
+
+TASK
+ 1.includes() 2.replace() 3.startsWith() 4.endsWith() 5.indexOf()
+ 6.Task on slide 56
