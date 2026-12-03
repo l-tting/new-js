@@ -92,10 +92,19 @@ JS -> user interactivity
     -= , /=, **=, %=
 
 4. Comparison Operators -> used to compare two or more values 
-    == : loose equality
-    === : strict equality
+    == : loose equality : checks for value only and ignores type -> allows for type coercion
+    === : strict equality : checks for both value and type : doesnt allow for type coercion 
+    =! : loose inequality
+    ==! : strict inequality
 
 true -> false
+
+*type conversion*
+-> explicit conversion of data from one type to another -> done by the programmer
+*type coercion*
+-> implicit / automatic conversion of data from type to another -> done by the language 
+
++ --> can be used for both adding numbers or concatting strings (overloading)
 
 
 
