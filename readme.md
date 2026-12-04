@@ -110,5 +110,51 @@ true -> false
 
 
 TASK
+
  1.includes() 2.replace() 3.startsWith() 4.endsWith() 5.indexOf()
  6.Task on slide 56
+
+
+ *CONDITIONAL STATEMENTS*
+-> Allow us to build programs that make decisions based on input and predefined factors
+-> The decision maker of programming
+-> Types : 
+  1. If statement
+  2. Ternary Operator
+
+  *syntax of if statements*
+
+if(condition){
+  //what happens if condition is met
+}else{
+   // what happens if condition is not met
+}
+
+
+*multiple conditions*
+if (condition 1){
+   //what happens if condition 1 is met
+}else if (condition 2){
+   // what happens if condition 2 is met
+}else{
+   // what happens if all conditions are not met
+}
+*JS defines blocks using {}*
+
+*user input*
+-> JS enables / allows user input using a function called prompt() 
+-> equivalent of input() in Python
+-> Data from user input is always a string 
+
+
+*digit string* -> a string made up of numeric values only 
+*nested if* -> an if within an if
+
+-> nested if && typeof
+
+if -> type ---> nested if (for value-which one is large )
+
+
+*TASK*
+ -> All questions on slide 69
+
