@@ -156,5 +156,75 @@ if -> type ---> nested if (for value-which one is large )
 
 
 *TASK*
- -> All questions on slide 69
+ -> All questions on slide 69. 
+
+
+
+ *DATA STRUCTURES IN JS* 
+ --> Inbuilt structures / collections that allow us to hold / store more than one data or value 
+ --> We have 2 collections in JS:
+ 1. Arrays
+ 2. Objects
+
+*Arrays* 
+-> Ordered data collection used to store more than one value 
+-> It is the equivalent of a Python list except for one difference 
+*Properties of arrays*
+1. They can hold more than one value of any data type
+2. They are ordered - items can be accessed via indexing 
+3. They are mutable -> can be changed
+4. JS arrays dont support -ve based indexing by default unless when using at() method
+
+
+*Array methods*
+1. Create an array -> []
+2. Accessing items in an array 
+     -> default indexing 
+     -> at() : can be used for both zero based and -ve based indexing
+3. Length : no of items in an array
+4. Slice : extracting a subarray from an array
+      -> slice(start,end) 
+5. includes() -> checks whether an item exists in an array or not - returns a boolean
+6. reverse() -> changes the order of an array 
+7. adding items in an array
+    -> push() : add items at the end
+    -> unshift() : add items at the start
+8.removing array items
+    -> pop() : removes the last element
+    -> shift() : remove the first element 
+
+9. splice()-> to add , remove or replace elements in an array depeding on arguments passed
+    -> splice(start,delete_count, items to add)
+
+
+*OBJECTS*
+-> Are collections that store data in key-value pairs
+-> Are the equivalent of Python dictionaries
+
+*Properties of Objects*
+1. They store data in key-value pairs
+2. The key is used to access the value
+3. The key is considered to be a string
+4. The value can be of any data type
+5. They are mutable
+6. Keys must be unique
+
+property = key + value
+
+*Object Operations*
+1. accessing values in objects : we have 2 ways
+    -> dot notation : used when the key follows identifier naming rules
+    -> bracket notation : used regardless of whether the key follows identifier naming rules or not 
+2. Object.keys() -> returns all object keys in an array
+3. Object.values() -> returns all object values in an array
+4. Object.entries() -> returns all object key-value pairs in an array of arrays
+
+
+
+
+   *TASK*
+-> Find out how the methods below work:
+1. join()
+2. sort()
+3. Task on slide 72 and 73
 
