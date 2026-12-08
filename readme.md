@@ -175,7 +175,6 @@ if -> type ---> nested if (for value-which one is large )
 3. They are mutable -> can be changed
 4. JS arrays dont support -ve based indexing by default unless when using at() method
 
-
 *Array methods*
 1. Create an array -> []
 2. Accessing items in an array 
@@ -228,3 +227,52 @@ property = key + value
 2. sort()
 3. Task on slide 72 and 73
 
+
+*LOOPS IN JS*
+-> A loop is a block of code that executes repeatedly as long as a specified condition is met 
+-> Meant to reduce redundancy in code
+
+*types of loops*
+1. for loop 
+   -> uses for keyword
+   -> use it when we know before hand how many times we need to loop
+   -> has 3 parts:
+      1. initialization  : starting point -> where do i start looping from?
+            e.g. output numbers from 100 to 200 --> initialization is 100
+      2. condition : condition that must be met for the loop to keep running . It is checked with every iteration 
+           -> once the condition is no longer met , the loop breaks
+            e.g  all numbers in the output must lie in the range 100 to 200
+      3. update -> what happens after each iteration -> either increment or decrement (++ or -- )
+          
+          
+
+      for(initializaion ; condition ; update){
+          //block of code to be executed repeatedly
+      }
+2. while loop
+   -> uses the while keyword
+   -> executes as long the condition is met
+
+
+
+initialization = 100
+condition : 100 >= i <= 200
+update = ++
+
+100++
+101++
+102++
+
+199++
+200++
+
+
+*looping through arrays* 
+--> when looping through arrays i will represent index
+*nested loops*
+*while*
+
+
+*TASK*
+1. On objects and arrays -> slide 78 and 79
+2. On Loops -> slide 82
