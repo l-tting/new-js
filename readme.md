@@ -223,7 +223,7 @@ property = key + value
 
    *TASK*
 -> Find out how the methods below work:
-1. join()
+1. join() -> join array elements using a specificed element / char / symbol
 2. sort()
 3. Task on slide 72 and 73
 
@@ -276,3 +276,22 @@ update = ++
 *TASK*
 1. On objects and arrays -> slide 78 and 79
 2. On Loops -> slide 82
+
+
+
+
+0-50m.        51-100m           >100m
+///          //
+
+
+*Nested Loops*
+-> A loop within another loop 
+-> For a nested loops : for a single iteration of the outer loop , the inner loop
+must iterate /loop to completion
+ -> for(let i = )
+*While*
+-> doesnt have 3 part formation like for -> only specifies condition
+-> uses the while keyword
+
+
+**FUNCTIONS**

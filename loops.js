@@ -54,3 +54,32 @@ console.log(even) //6) [102, 20, 2, 4, 30, 22]
 // length = 8
 // last index = 7 => last index = length - 1
 
+
+
+for(let i = 1; i <= 5; i++){
+     console.log(i)
+}
+
+1
+2
+3
+4
+5
+
+for(let i = 1; i <= 5; i++){
+     for(let j = 2; j <= 4; j++){
+         for(let k = 3; k <=5 ; k++){
+              console.log(i,j,k)
+         }
+     }
+}
+
+1,2,3
+1,2,4
+1,2,5
+1,3,3
+1,3,4
+1,3,5
+
+
+
