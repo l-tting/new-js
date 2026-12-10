@@ -288,10 +288,68 @@ update = ++
 -> A loop within another loop 
 -> For a nested loops : for a single iteration of the outer loop , the inner loop
 must iterate /loop to completion
- -> for(let i = )
+
 *While*
 -> doesnt have 3 part formation like for -> only specifies condition
 -> uses the while keyword
 
 
-**FUNCTIONS**
+**FUNCTIONS** 
+**1. What is a function?*
+  ---> A reusable block of code meant to perform a specific task
+
+*2. Why use a function?*
+    -> Reusability  -> use parameters and arguments
+    -> Modularity : breaking a large program into smaller manageable pieces
+    -> Better readability
+    -> Scalability
+    -> Better debugging and maintenance
+
+*3. Syntax of a function in JS*
+     -> to create a function in JS , we use the function keyword 
+
+     function function_name(){
+         //block of code to be executed -> func body
+     }
+
+
+*4. Parts of a function*
+    -> function definition : function keyword + function name + possible parameters
+         e.g. function sum_numbers(), function sum_numbers(x,y)
+        
+    -> function body : the code / task to be executed by the function
+        
+    -> function call : calling a function by its name for it to execute its task(whatever is found in the
+            func body)
+
+*5. How to make functions reusable*
+  ->To make a function reusable, we use parameters and arguments
+  -> parameters: temporary / placeholder variables that make a function resuable _ passed in the func definition
+  -> arguments : the actual values passed in place of parameters -> passed in the func call
+  -> N/B: The no and order of parameters must match the no and order of arguments
+
+*6. Scope*. 
+  -> Determines where a variable is accessible in a program 
+  -> Two types of scope
+   1. Global Scope 
+      -> Contains global variables and data
+      -> Variables in the global scope are accessible anywhere in the program
+   2. Local / Block scope
+       -> contains local variables and data
+       -> Local variables are only accessible in their defined scopes
+ 
+  
+*7. return*
+   -> a keyword used with functions to return a value and signify the end of a function
+   -> once a value is returned , the function terminates at that point 
+   -> conventionally used in place of console.log() with functions 
+
+
+   *TASK*
+-> Intermediate tasks on slide 83
+-> Do question: 3,4,5,7,10
+
+
+
+
+    
